@@ -47,10 +47,12 @@ Virtuaalikoneelle määritellään kiintolevy, joka voidaan luoda samalla kuin v
 
 Lopuksi määritellään, mistä virtuaalikoneen käyttöjärjestelmä asennusmedia löytyy. Usein on järkevää valita myöhemmin tapahtuva asennus (1). Asennuksen voi tehdä myös oikeaslta DVD-asemalta tai ISO-tiedostosta (2), levykkeeltä (3) tai verkon asennuspalvelimelta (4).
 
-``` Name: Helpdesk1
+```
+Name: Helpdesk1
 Generation: Generation 2
 Memory: 4096 MB
 Network: NatSwitch
 Hard Disk: D:\Hyper-V\Helpdesk1\Helpdesk1\Virtual Hard Disks\Helpdesk1.vhdx (VHDX, dynamically expanding)
 Operating System: Will be installed at a later time
+
 ```
