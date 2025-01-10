@@ -35,4 +35,8 @@ Tarkista aina asennettavan järjestelmän dokumentaatiosta minimivaatimukset tai
 
 Valitaan tarkoitukseen soveltuva virtuaalikytkin ´Bridged`-verkko mahdollistaa virtuaalikoneen kytkemisen suoraan todelliseen lähiverkkoon. Virtuaalikoneelle on silloin annettava oikeassa verkossa toimivat IP-asetukset. `NatSwitch` mahdollistaa sen, että virtuaalikoneella on jokin muu kuin oikean verkon IP-osoite. Kun kone liikennöi Internettiin, sen IP-osoitteen tilanne annetaan oikean koneen IP-osoite. `Default Switch`-asetusta voi kokeilla, mikäli `NatSwitch`-asetuksella ei saa yhteyttä.
 
+![image](https://github.com/user-attachments/assets/434afaa7-6360-4a93-afd3-160134a9b5d0)
+
+Virtuaalikoneelle määritellään kiintolevy, joka voidaan luoda samalla kuin virtuaalikone (1) tai virtuaalikone voi käyttää aiemmin luotua levyä (2) tai se voidaan luoda myöhemmin
+
 
