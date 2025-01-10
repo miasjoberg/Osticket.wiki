@@ -56,3 +56,6 @@ Hard Disk: D:\Hyper-V\Helpdesk1\Helpdesk1\Virtual Hard Disks\Helpdesk1.vhdx (VHD
 Operating System: Will be installed at a later time
 
 ```
+## Asetusten muuttaminen 
+
+![image](https://github.com/user-attachments/assets/31391fbc-7206-4086-a065-96cb452f6463)
