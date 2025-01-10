@@ -14,3 +14,5 @@ Verkkoliitäntä | NatSwitch
 Secure Boot | Microsoft UEFI Certificate Authority
 Kiintolevy |Helpdesk.vhdx
 DCV-Asema | `M:\lnx\Debian\debian-12.7.0-amd64-netinst.iso`
+
+![image](https://github.com/user-attachments/assets/6b1525ad-c7f1-460b-843e-f8bd1617e106)
