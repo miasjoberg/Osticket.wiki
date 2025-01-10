@@ -27,7 +27,7 @@ Nykyaikaiset käyttöjärjestelmät kannattaa määritellä 2. sukupolven virtua
 
 ![image](https://github.com/user-attachments/assets/f4a37ab0-5f51-45cf-bc47-c5436b5136fe)
 
-Määritellään tarvittavan keskusmuistin minimimäärä ja mahdollistetann dynaamisen muistin kasvatus.
+Määritellään tarvittavan keskusmuistin minimimäärä ja mahdollistetaan dynaamisen muistin kasvatus.
 Tarkista aina asennettavan järjestelmän dokumentaatiosta minimivaatimukset tai suositukset. 
 
 ![image](https://github.com/user-attachments/assets/c0556965-48c3-4877-ab7d-b7f8daf4c81b)
@@ -37,6 +37,6 @@ Valitaan tarkoitukseen soveltuva virtuaalikytkin ´Bridged`-verkko mahdollistaa 
 
 ![image](https://github.com/user-attachments/assets/434afaa7-6360-4a93-afd3-160134a9b5d0)
 
-Virtuaalikoneelle määritellään kiintolevy, joka voidaan luoda samalla kuin virtuaalikone (1) tai virtuaalikone voi käyttää aiemmin luotua levyä (2) tai se voidaan luoda myöhemmin
+Virtuaalikoneelle määritellään kiintolevy, joka voidaan luoda samalla kuin virtuaalikone (1) tai virtuaalikone voi käyttää aiemmin luotua levyä (2) tai se voidaan luoda myöhemmin (3).
 
-
+> :warning: Oletuksena kiintolevyn koko on 127 gb, levyn koko OSTickettille voi olla esim 20 Gb.
