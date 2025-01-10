@@ -21,8 +21,7 @@ Nimetään virtuaalikone (1)
 Valitaan tallennus hakemisto (2)
 Painetaan Next-painiketta (3).
 
-![image](https://github.com/user-attachments/assets/c512e8c3-1c34-4551-ad90-985671280aa0)
-
+![image](https://github.com/user-attachments/assets/4f2b0da1-28b8-4d9e-beda-0cde900656de)
 
 Nykyaikaiset käyttöjärjestelmät kannattaa määritellä 2. sukupolven virtuaalikoneksi (Generation 2).
 
