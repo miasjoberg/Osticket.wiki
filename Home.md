@@ -19,4 +19,9 @@ DCV-Asema | `M:\lnx\Debian\debian-12.7.0-amd64-netinst.iso`
 
 Nimetään virtuaalikone (1)
 Valitaan tallennus hakemisto (2)
-Painetaan Next-painiketta (3)
+Painetaan Next-painiketta (3).
+
+![image](https://github.com/user-attachments/assets/351de594-5291-496f-a0b3-7084f4d886aa)
+
+Nykyaikaiset käyttöjärjestelmät kannattaa määritellä 2. sukupolven virtuaalikoneksi (Generation 2).
+
