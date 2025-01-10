@@ -16,3 +16,7 @@ Kiintolevy |Helpdesk.vhdx
 DCV-Asema | `M:\lnx\Debian\debian-12.7.0-amd64-netinst.iso`
 
 ![image](https://github.com/user-attachments/assets/6b1525ad-c7f1-460b-843e-f8bd1617e106)
+
+Nimetään virtuaalikone (1)
+Valitaan tallennus hakemisto (2)
+Painetaan Next-painiketta (3)
