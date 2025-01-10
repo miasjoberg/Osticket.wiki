@@ -40,3 +40,7 @@ Valitaan tarkoitukseen soveltuva virtuaalikytkin ´Bridged`-verkko mahdollistaa 
 Virtuaalikoneelle määritellään kiintolevy, joka voidaan luoda samalla kuin virtuaalikone (1) tai virtuaalikone voi käyttää aiemmin luotua levyä (2) tai se voidaan luoda myöhemmin (3).
 
 > :warning: Oletuksena kiintolevyn koko on 127 gb, levyn koko OSTickettille voi olla esim 20 Gb.
+![image](https://github.com/user-attachments/assets/58b99354-9927-449e-9917-d6a9f4328aa4)
+
+
+Lopuksi määritellään, mistä virtuaalikoneen käyttöjärjestelmä asennusmedia löytyy. Usein on järkevää valita myöhemmin tapahtuva asennus (1). Asennuksen voi tehdä myös oikeaslta DVD-asemalta tai ISO-tiedostosta (2), levykkeeltä (3) tai verkon asennuspalvelimelta (4)
