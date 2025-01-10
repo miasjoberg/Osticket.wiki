@@ -25,3 +25,8 @@ Painetaan Next-painiketta (3).
 
 Nykyaikaiset käyttöjärjestelmät kannattaa määritellä 2. sukupolven virtuaalikoneksi (Generation 2).
 
+![image](https://github.com/user-attachments/assets/f4a37ab0-5f51-45cf-bc47-c5436b5136fe)
+
+Määritellään tarvittavan keskusmuistin minimimäärä ja mahdollistetann dynaamisen muistin kasvatus.
+Tarkista aina asennettavan järjestelmän dokumentaatiosta minimivaatimukset tai suositukset. 
+
