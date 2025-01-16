@@ -56,9 +56,10 @@ Hard Disk: D:\Hyper-V\Helpdesk1\Helpdesk1\Virtual Hard Disks\Helpdesk1.vhdx (VHD
 Operating System: Will be installed at a later time
 
 ```
-## Asetusten muuttaminen 
+## Asetusten korjaaminen 
 
 ![image](https://github.com/user-attachments/assets/31391fbc-7206-4086-a065-96cb452f6463)
 
 ![image](https://github.com/user-attachments/assets/fe5db9d6-7773-4ac3-a935-c63791d07642)
 
+⚠️ DVD-asema ei toimi, jos asennusmedia lisätään jälkikäteen. Valitse siis asennusmedian sijainti luontivaiheessa.
